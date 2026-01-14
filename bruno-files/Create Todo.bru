@@ -1,0 +1,24 @@
+meta {
+  name: Create Todo
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8080/todo
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "Städa",
+    "deadline": "2026-01-26",
+    "username": "Ironman"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

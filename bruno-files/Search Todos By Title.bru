@@ -1,0 +1,21 @@
+meta {
+  name: Search Todos By Title
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8080/todo/search?deadline=2026-01-23&title=Ha
+  body: none
+  auth: inherit
+}
+
+params:query {
+  deadline: 2026-01-23
+  title: Ha
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
